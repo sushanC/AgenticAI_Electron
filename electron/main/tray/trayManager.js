@@ -55,7 +55,8 @@ let _windowManager = null;
 
 let _aiStatus     = '● Online';
 let _voiceStatus  = '🎙️ Standby';
-let _currentModel = '⚡ Gemini 3.6 Flash';
+const CANONICAL_MODEL_DISPLAY = '🧠 Qwen3:4B · Ollama';
+let _currentModel = CANONICAL_MODEL_DISPLAY;
 let _workspace    = 'Default Workspace';
 
 let _recentChats  = [];  // [{ label: string, id: string }]
@@ -222,8 +223,8 @@ function updateVoiceStatus(status) {
   _rebuildMenu();
 }
 
-function updateModel(modelName) {
-  _currentModel = modelName || '⚡ Gemini 3.6 Flash';
+function updateModel(_modelName) {
+  _currentModel = CANONICAL_MODEL_DISPLAY;
   _rebuildMenu();
 }
 

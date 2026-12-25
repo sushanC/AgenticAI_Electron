@@ -27,7 +27,7 @@ const PRELOAD_PATH  = path.join(ELECTRON_ROOT, 'preload.js');
 const DIST_PATH     = path.resolve(
   ELECTRON_ROOT,
   '..',
-  'AgenticAI_Frontend',
+  'AgenticAI_Frontend2.0',
   'dist'
 );
 
